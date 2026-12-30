@@ -1,0 +1,3 @@
+# Sample values shipped by the upstream charts.
+values/values.grafana-operator-reference.yaml:generic-api-key:712
+values/values.yugabyte-reference.yaml:private-key:80
